@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Blame"],"fn":["aggregate_signatures","generate_partial_signatures"]};
